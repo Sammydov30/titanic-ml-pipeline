@@ -1,0 +1,11 @@
+# Model artifacts stay out of Git (use a registry / storage in production)
+models/
+*.joblib
+
+# Python caches
+__pycache__/
+*.py[cod]
+
+# OS / editor junk
+.DS_Store
+.vscode/
